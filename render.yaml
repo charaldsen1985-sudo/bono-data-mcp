@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bono-data-mcp
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    envVars:
+      - key: MCP_PATH
+        sync: false
